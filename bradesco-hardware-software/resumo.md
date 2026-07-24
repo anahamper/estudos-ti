@@ -12,20 +12,18 @@ Introdução a Hardware e Software
 Aplicativos: são os softwares que rodam funções específicas (editor de texto, processador de dados, etc.). Podem vir junto com o sistema operacional ou serem acessados pela web.
 
     Componentes Internos
- •	HD(Hard Disk): é o principal dispositivo de armazenamento interno, guarda os dados de forma permanente e tem vários tipos, com capacidade e desempenho diferentes.
+ •	*HD(Hard Disk):* é o principal dispositivo de armazenamento interno, guarda os dados de forma permanente e tem vários tipos, com capacidade e desempenho diferentes.
+   ! Os discos evoluíram para SSD (Solid State Drive),que é menor,sem partes móveis ou mecânicas e usa memória flash (mesma dos pen-drives), por isso é mais rápido.
+
+•	*Processador:* é o cérebro do computador, faz o processamento dos dados. Precisa de um cooler (fan) para não superaquecer.
+•	*Memória RAM:* é a que envia instruções para o processador sobre os dados que precisam ser processados. Diferente do HD, ela é temporária (apaga tudo quando reinicia/desliga). Função principal: deixar o processamento mais rápido, agilizando o acesso a dados usados recentemente.
+•	*Placa de vídeo:* cuida da imagem exibida no monitor. Pode ser:
+•	*Onboard:* integrada/embarcada na placa-mãe
+•	*Offboard:* comprada à parte, conectada por slots, mais potente, mais qualidade gráfica
+•	*Fonte de alimentação:* dá a energia.
+•	*Placa-mãe:* é o componente que conecta tudo (os componentes internos e externos do computador se comunicam através dela), por meio de portas:
 	
-•	Os discos evoluíram para SSD (Solid State Drive), que é menor, sem partes móveis ou mecânicas e usa memória flash (mesma dos pen-drives), por isso é mais rápido.
-	
-•	Processador: é o cérebro do computador, faz o processamento dos dados. Precisa de um cooler (fan) para não superaquecer.
-	
-•	Memória RAM: é a que envia instruções para o processador sobre os dados que precisam ser processados. Diferente do HD, ela é temporária (apaga tudo quando reinicia/desliga). Função principal: deixar o processamento mais rápido, agilizando o acesso a dados usados recentemente.
-	
-•	Placa de vídeo: cuida da imagem exibida no monitor. Pode ser:
-	•	Onboard: integrada/embarcada na placa-mãe
-	•	Offboard: comprada à parte, conectada por slots, mais potente, mais qualidade gráfica
-	•	Fonte de alimentação: dá a energia.
-	•	Placa-mãe: é o componente que conecta tudo (os componentes internos e externos do computador se comunicam através dela), por meio de portas:
-	•	USB: dispositivo móvel de armazenamento
+ •	USB: dispositivo móvel de armazenamento
 	•	PS2: dispositivos de entrada (mouse, teclado)
 	•	HDMI/VGA/DVI: saída de vídeo para monitor — cada um entrega um tipo de qualidade de imagem
 
@@ -59,24 +57,27 @@ Todo chipset é dividido em duas partes:
 	•	Ponte Sul: controla os demais componentes, incluindo dispositivos de entrada e saída, o disco rígido, portas de comunicação e slots de expansão.
 
     Portas de Comunicação
-•	Físicas (do hardware, entrada de dados): USB, Serial (impressoras) e PS2 (mouse/teclado)
-•	Lógicas (comunicação do sistema): TCP e UDP, que transportam informações dentro das aplicações
+•	*Físicas* (do hardware, entrada de dados): USB, Serial (impressoras) e PS2 (mouse/teclado)
+•	*Lógicas* (comunicação do sistema): TCP e UDP, que transportam informações dentro das aplicações
 
-    BIOS
-= Basic Input/Output System
+    *BIOS*
+= *Basic Input/Output System*
 É o programa que configura os componentes do computador e inicializa o sistema operacional.
-	•	Permite escolher a ordem de boot (USB, DVD ou HD) — ou seja, de onde o PC vai carregar o sistema
-	•	Permite desabilitar dispositivos e ajustar configurações do sistema
-	•	Acesso geralmente pelas teclas F2 ou Delete
+
+•	Permite escolher a ordem de boot (USB, DVD ou HD) — ou seja, de onde o PC vai carregar o sistema
+•	Permite desabilitar dispositivos e ajustar configurações do sistema
+•	Acesso geralmente pelas teclas F2 ou Delete
 
      Armazenamento, Representação e Virtualização
 
-#Armazenamento: reunir e conservar dados.
+*#Armazenamento:* reunir e conservar dados.
 	•	Dispositivos de armazenamento: CD, DVD e atual HD, SSD e dispositivos móveis (USB, pen drive e HD externo, conectado via USB)
-#Representação: usar dados para comunicação e programação.
+
+*#Representação:* usar dados para comunicação e programação.
 	•	Os computadores armazenam e manipulam informação usando números binários (0 e 1), chamados de bits. É a base da “linguagem” que os computadores usam pra funcionar.
 	•	Um conjunto de 8 bits forma 1 byte.
-#Virtualização: aplicar dados com o fim de utilizar programas sem precisar de um componente físico.
+
+*#Virtualização:* aplicar dados com o fim de utilizar programas sem precisar de um componente físico.
 	•	Um servidor físico virtualiza: memória, processador, armazenamento, rede, sistema operacional, dados e aplicativos, resultando em várias máquinas isoladas entre si, sem desperdiçar recursos (evita subutilização).
 	•	A virtualização evita desperdício de processamento, melhora custo/espaço/energia. É o conceito por trás da computação em nuvem (Cloud Computing).
 
@@ -85,17 +86,25 @@ Pra manter a qualidade e o bom funcionamento do computador é necessário fazer 
 Além da manutenção física, existem configurações que não são feitas diretamente pelo usuário, mas influenciam o funcionamento — no caso, a BIOS, que identifica todos os componentes ligados à placa-mãe e guarda no CMOS os parâmetros de configuração (setados pelo menu setup). Ela também controla as unidades de disco e a ordem de boot.
 
       Segurança da Informação
-   #Pilares
-	•	Disponibilidade: rede/sistema sempre no ar (uptime). Usa equipamentos para evitar interrupções — essencial para produção da empresa.
-	•	Confidencialidade: impede acesso não autorizado aos dados. Usa criptografia (ex: BitLocker em notebooks). Se a senha for descoberta, a proteção é desabilitada, expondo dados e sistema.
-	•	Integridade: ligada à confidencialidade. Para alterar uma informação, o atacante geralmente precisa primeiro quebrar a confidencialidade.
+   *#Pilares*
+	•	*Disponibilidade:* rede/sistema sempre no ar (uptime). Usa equipamentos para evitar interrupções — essencial para produção da empresa.
+	•	*Confidencialidade:* impede acesso não autorizado aos dados. Usa criptografia (ex: BitLocker em notebooks). Se a senha for descoberta, a proteção é desabilitada, expondo dados e sistema.
+	•	*Integridade:* ligada à confidencialidade. Para alterar uma informação, o atacante geralmente precisa primeiro quebrar a confidencialidade.
     
-   #Ameaças
-	•	Phishing: “pesca” informações que trafegam pela rede utilizando o e-mail (fingem ser de banco/empresa, usam do engano e a vítima acaba cedendo dados e senhas)
-	•	Hoax: notícia falsa (fake news) que engana o usuário a clicar em links maliciosos, e o próprio acaba repassando para demais pessoas
-	•	Malware: software malicioso, executado para fins ilícitos ou maliciosos
-	•	Vírus: se anexa a um arquivo e precisa de uma ação do usuário para se propagar
-	•	Worm: se propaga sozinho, explora falhas ativas e se espalha pela rede sem precisar de ação do usuário
-	•	Spyware: espiona e monitora atividade, sem que o usuário perceba
-	•	Adware: exibe propagandas indesejadas, pode vir acoplado a outros programas
+   *#Ameaças*
+	
+•	Phishing: “pesca” informações que trafegam pela rede utilizando o e-mail (fingem ser de banco/empresa, usam do engano e a vítima acaba cedendo dados e senhas)
+	
+•	Hoax: notícia falsa (fake news) que engana o usuário a clicar em links maliciosos, e o próprio acaba repassando para demais pessoas
+	
+•	Malware: software malicioso, executado para fins ilícitos ou maliciosos
+	
+•	Vírus: se anexa a um arquivo e precisa de uma ação do usuário para se propagar
+	
+•	Worm: se propaga sozinho, explora falhas ativas e se espalha pela rede sem precisar de ação do usuário
+	
+•	Spyware: espiona e monitora atividade, sem que o usuário perceba
+	
+•	Adware: exibe propagandas indesejadas, pode vir acoplado a outros programas
+
 	•	Cavalo de Troia (Trojan): se passa por algo útil/legítimo, mas abre brechas de segurança no sistema
