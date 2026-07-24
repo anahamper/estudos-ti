@@ -11,7 +11,7 @@ Introdução a Hardware e Software
 Aplicativos: são os softwares que rodam funções específicas (editor de texto, processador de dados, etc.). Podem vir junto com o sistema operacional ou serem acessados pela web.
 
     Componentes Internos
-•	HD (Hard Disk): é o principal dispositivo de armazenamento interno, guarda os dados de forma permanente e tem vários tipos, com capacidade e desempenho diferentes.
+ •	HD(Hard Disk): é o principal dispositivo de armazenamento interno, guarda os dados de forma permanente e tem vários tipos, com capacidade e desempenho diferentes.
 	•	Os discos evoluíram para SSD (Solid State Drive), que é menor, sem partes móveis ou mecânicas e usa memória flash (mesma dos pen-drives), por isso é mais rápido.
 	•	Processador: é o cérebro do computador, faz o processamento dos dados. Precisa de um cooler (fan) para não superaquecer.
 	•	Memória RAM: é a que envia instruções para o processador sobre os dados que precisam ser processados. Diferente do HD, ela é temporária (apaga tudo quando reinicia/desliga). Função principal: deixar o processamento mais rápido, agilizando o acesso a dados usados recentemente.
@@ -39,6 +39,7 @@ O número no nome é o dobro do clock externo real da memória. Ou seja, uma DDR
     Slots
 #Slots de memória: variam entre placas-mãe, cada uma com sua própria configuração e compatibilidade. Não é recomendado misturar tipos diferentes de memória ao mesmo tempo no PC — pode dar problema de reconhecimento e o hardware não funcionar direito.
 #Slots de expansão: servem pra adicionar mais funções ao computador (ex: uma placa de vídeo ou de som melhor que a original). Também variam conforme a tecnologia suportada.
+
 Tipos de slot de expansão (por ordem de evolução):
   	1.	ISA — o mais antigo
    2.	PCI — surgiu em 1990, criado pela Intel
@@ -77,12 +78,14 @@ Todo chipset é dividido em duas partes:
       Prevenção e Manutenção
 Pra manter a qualidade e o bom funcionamento do computador é necessário fazer monitoramento e manutenção preventiva, tanto no hardware quanto no software: manter a máquina sempre limpa, não deixar ligada por muito tempo à toa, evitar umidade etc.
 Além da manutenção física, existem configurações que não são feitas diretamente pelo usuário, mas influenciam o funcionamento — no caso, a BIOS, que identifica todos os componentes ligados à placa-mãe e guarda no CMOS os parâmetros de configuração (setados pelo menu setup). Ela também controla as unidades de disco e a ordem de boot.
-Segurança da Informação
-     #Pilares
+
+      Segurança da Informação
+   #Pilares
 	•	Disponibilidade: rede/sistema sempre no ar (uptime). Usa equipamentos para evitar interrupções — essencial para produção da empresa.
 	•	Confidencialidade: impede acesso não autorizado aos dados. Usa criptografia (ex: BitLocker em notebooks). Se a senha for descoberta, a proteção é desabilitada, expondo dados e sistema.
 	•	Integridade: ligada à confidencialidade. Para alterar uma informação, o atacante geralmente precisa primeiro quebrar a confidencialidade.
-     #Ameaças
+    
+   #Ameaças
 	•	Phishing: “pesca” informações que trafegam pela rede utilizando o e-mail (fingem ser de banco/empresa, usam do engano e a vítima acaba cedendo dados e senhas)
 	•	Hoax: notícia falsa (fake news) que engana o usuário a clicar em links maliciosos, e o próprio acaba repassando para demais pessoas
 	•	Malware: software malicioso, executado para fins ilícitos ou maliciosos
