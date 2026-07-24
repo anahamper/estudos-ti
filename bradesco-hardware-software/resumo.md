@@ -4,7 +4,8 @@ Introdução a Hardware e Software
 
    Um sistema computacionalé um conjunto de dispositivos eletrônicos (Hardware) capaz de processar informações de acordo com um programa (Software).
 	•	Hardware: é a parte física, tudo que se pode tocar e onde o usuário vai mexer através dos periféricos (mouse, teclado, etc.)
-	•	Software: é a parte abstrata do sistema, feita de instruções e linguagem de programação, que codifica e executa (manda no hardware)
+	
+•	Software: é a parte abstrata do sistema, feita de instruções e linguagem de programação, que codifica e executa (manda no hardware)
 
     Sistema Operacional
 É a parte lógica do computador, é o intermediário entre o usuário e o computador. Executa rotinas, usa os recursos de processamento, memória e armazenamento.
@@ -12,10 +13,14 @@ Aplicativos: são os softwares que rodam funções específicas (editor de texto
 
     Componentes Internos
  •	HD(Hard Disk): é o principal dispositivo de armazenamento interno, guarda os dados de forma permanente e tem vários tipos, com capacidade e desempenho diferentes.
-	•	Os discos evoluíram para SSD (Solid State Drive), que é menor, sem partes móveis ou mecânicas e usa memória flash (mesma dos pen-drives), por isso é mais rápido.
-	•	Processador: é o cérebro do computador, faz o processamento dos dados. Precisa de um cooler (fan) para não superaquecer.
-	•	Memória RAM: é a que envia instruções para o processador sobre os dados que precisam ser processados. Diferente do HD, ela é temporária (apaga tudo quando reinicia/desliga). Função principal: deixar o processamento mais rápido, agilizando o acesso a dados usados recentemente.
-	•	Placa de vídeo: cuida da imagem exibida no monitor. Pode ser:
+	
+•	Os discos evoluíram para SSD (Solid State Drive), que é menor, sem partes móveis ou mecânicas e usa memória flash (mesma dos pen-drives), por isso é mais rápido.
+	
+•	Processador: é o cérebro do computador, faz o processamento dos dados. Precisa de um cooler (fan) para não superaquecer.
+	
+•	Memória RAM: é a que envia instruções para o processador sobre os dados que precisam ser processados. Diferente do HD, ela é temporária (apaga tudo quando reinicia/desliga). Função principal: deixar o processamento mais rápido, agilizando o acesso a dados usados recentemente.
+	
+•	Placa de vídeo: cuida da imagem exibida no monitor. Pode ser:
 	•	Onboard: integrada/embarcada na placa-mãe
 	•	Offboard: comprada à parte, conectada por slots, mais potente, mais qualidade gráfica
 	•	Fonte de alimentação: dá a energia.
